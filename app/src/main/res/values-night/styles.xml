@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Daymark" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">@font/dm_sans_regular</item>
+        <item name="android:colorAccent">#BCE0C4</item>
+        <item name="android:windowBackground">#101713</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowSoftInputMode">adjustResize</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+</resources>
